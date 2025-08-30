@@ -1,0 +1,74 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Protector Solar Dermatológico FPS50",
+      "precio": 2500,
+      "img": "https://farmacityar.vtexassets.com/arquivos/ids/247973/135868_protector-fps-50-con-vitamina-e-resistente-al-agua-x-250-ml__imagen-1.jpg?v=638325397091270000",
+      "especialidad": "Dermatología"
+    },
+    {
+      "id": 2,
+      "nombre": "CeraVe Gel Control Imperfecciones",
+      "precio": 6000,
+      "img": "https://m.media-amazon.com/images/I/61drliSbBTL.jpg",
+      "especialidad": "Dermatología"
+    },
+    {
+      "id": 3,
+      "nombre": "Centrum Base",
+      "precio": 3000,
+      "img": "https://i-cf65.ch-static.com/content/dam/cf-consumer-healthcare/bp-wellness-centrum/it_AR/products/product-01/PA_62000000082223_CENTRUM_BASE_60_Carton.jpg?auto=format",
+      "especialidad": "Nutrición"
+    },
+    {
+      "id": 4,
+      "nombre": "Plan nutricional para mejorar tu salud, personalizado",
+      "precio": 5000,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaq_F5vhSboeU0ozAhmd-hJEHENs1IvpE9Dg&s",
+      "especialidad": "Nutrición"
+    },
+    {
+      "id": 5,
+      "nombre": "Crema Antiage",
+      "precio": 3500,
+      "img": "https://via.placeholder.com/200?text=Crema+Antiage",
+      "especialidad": "Medicina Estética"
+    },
+    {
+      "id": 6,
+      "nombre": "Sesión de Ácido Hialurónico",
+      "precio": 15000,
+      "img": "https://via.placeholder.com/200?text=Acido+Hialuronico",
+      "especialidad": "Medicina Estética"
+    },
+    {
+      "id": 7,
+      "nombre": "Limpieza Facial Profunda",
+      "precio": 4000,
+      "img": "https://via.placeholder.com/200?text=Limpieza+Facial",
+      "especialidad": "Cosmetología"
+    },
+    {
+      "id": 8,
+      "nombre": "Peeling Químico",
+      "precio": 8000,
+      "img": "https://via.placeholder.com/200?text=Peeling",
+      "especialidad": "Cosmetología"
+    },
+    {
+      "id": 9,
+      "nombre": "Evaluación Hormonal Completa",
+      "precio": 7000,
+      "img": "https://via.placeholder.com/200?text=Endocrinologia",
+      "especialidad": "Endocrinología"
+    },
+    {
+      "id": 10,
+      "nombre": "Tratamiento para Regulación Metabólica",
+      "precio": 9000,
+      "img": "https://via.placeholder.com/200?text=Metabolismo",
+      "especialidad": "Endocrinología"
+    }
+  ]
+}

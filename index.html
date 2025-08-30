@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Estética Elite - Turnos y Productos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>🏥 Clínica Estética Elite</h1>
+        <div class="nav-buttons">
+          <button class="nav-btn active" onclick="mostrarSeccion('turnos')">
+            📅 Turnos Médicos
+          </button>
+          <button class="nav-btn" onclick="mostrarSeccion('productos')">
+            🛍️ Productos
+          </button>
+        </div>
+      </header>
+
+      <!-- SECCIÓN TURNOS -->
+      <section id="turnos" class="section active">
+        <main class="main">
+          <div class="card">
+            <h2>Reservar Turno</h2>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Tu nombre completo" />
+
+            <label for="especialidad">Especialidad:</label>
+            <select id="especialidad">
+              <option>Cargando especialidades...</option>
+            </select>
+
+            <label for="dia">Día:</label>
+            <select id="dia">
+              <option value="">Seleccionar día</option>
+              <option value="Lunes">Lunes</option>
+              <option value="Martes">Martes</option>
+              <option value="Miércoles">Miércoles</option>
+              <option value="Jueves">Jueves</option>
+              <option value="Viernes">Viernes</option>
+            </select>
+
+            <label for="horario">Horario:</label>
+            <select id="horario">
+              <option>Seleccionar horario</option>
+            </select>
+
+            <button id="confirmarTurno" class="btn-confirmar">
+              Confirmar Turno
+            </button>
+          </div>
+
+          <div class="card">
+            <h2>Turnos Agendados</h2>
+            <p id="contador">0 turnos reservados</p>
+            <ul id="listaTurnos" class="lista-turnos"></ul>
+          </div>
+        </main>
+      </section>
+
+      <!-- SECCIÓN PRODUCTOS -->
+      <section id="productos" class="section">
+        <div class="card" style="max-width: none">
+          <h2>🌟 Productos de cuidado personal, estético y mas!</h2>
+          <div id="productosContainer" class="productos-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Botón carrito -->
+    <button class="carrito-toggle" onclick="toggleCarrito()">
+      🛒 <span class="carrito-badge" id="carritoCount">0</span>
+    </button>
+    <div class="overlay" id="overlay" onclick="cerrarCarrito()"></div>
+
+    <!-- Sidebar carrito -->
+    <div class="carrito-sidebar" id="carritoSidebar">
+      <div class="carrito-header">
+        <h3>🛒 Mi Carrito</h3>
+        <button class="btn-cerrar" onclick="cerrarCarrito()">✕</button>
+      </div>
+      <div class="carrito-contenido">
+        <div id="carritoItems"></div>
+        <div class="carrito-total" id="carritoTotal">Total: $0</div>
+        <button class="btn-checkout" onclick="finalizarCompra()">
+          💳 Finalizar Compra
+        </button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/turnos.js"></script>
+  </body>
+</html>

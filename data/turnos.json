@@ -1,0 +1,29 @@
+{
+  "especialidades": [
+    {
+      "id": 1,
+      "nombre": "Dermatología",
+      "horarios": ["10:00", "11:00", "12:00"]
+    },
+    {
+      "id": 2,
+      "nombre": "Nutrición",
+      "horarios": ["13:00", "14:00", "15:00"]
+    },
+    {
+      "id": 3,
+      "nombre": "Medicina Estética",
+      "horarios": ["16:00", "17:00"]
+    },
+    {
+      "id": 4,
+      "nombre": "Cosmetología",
+      "horarios": ["10:30", "11:30", "12:30"]
+    },
+    {
+      "id": 5,
+      "nombre": "Endocrinología",
+      "horarios": ["15:30", "16:30"]
+    }
+  ]
+}
