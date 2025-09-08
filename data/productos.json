@@ -3,7 +3,7 @@
     {
       "id": 1,
       "nombre": "Protector Solar Dermatológico FPS50",
-      "precio": 2500,
+      "precio": 7500,
       "img": "https://farmacityar.vtexassets.com/arquivos/ids/247973/135868_protector-fps-50-con-vitamina-e-resistente-al-agua-x-250-ml__imagen-1.jpg?v=638325397091270000",
       "especialidad": "Dermatología"
     },
@@ -11,63 +11,63 @@
       "id": 2,
       "nombre": "CeraVe Gel Control Imperfecciones",
       "precio": 6000,
-      "img": "https://m.media-amazon.com/images/I/61drliSbBTL.jpg",
+      "img": "https://static.sweetcare.com/img/prd/488/v-638521489791625502/cerave-016807ve-5.webp",
       "especialidad": "Dermatología"
     },
     {
       "id": 3,
       "nombre": "Centrum Base",
-      "precio": 3000,
-      "img": "https://i-cf65.ch-static.com/content/dam/cf-consumer-healthcare/bp-wellness-centrum/it_AR/products/product-01/PA_62000000082223_CENTRUM_BASE_60_Carton.jpg?auto=format",
+      "precio": 14000,
+      "img": "https://www.siemprefarmacias.com.ar/contenido/productos/original/1658762448-8049.jpeg",
       "especialidad": "Nutrición"
     },
     {
       "id": 4,
       "nombre": "Plan nutricional para mejorar tu salud, personalizado",
-      "precio": 5000,
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaq_F5vhSboeU0ozAhmd-hJEHENs1IvpE9Dg&s",
+      "precio": 5500,
+      "img": "https://blog.auna.pe/hubfs/que%20es%20un%20plan%20nutricional%20y%20como%20ayuda%20en%20tu%20rutina.webp",
       "especialidad": "Nutrición"
     },
     {
       "id": 5,
-      "nombre": "Crema Antiage",
+      "nombre": "Crema Antiage-Noche Bagóvit Pro Bio",
       "precio": 3500,
-      "img": "https://via.placeholder.com/200?text=Crema+Antiage",
+      "img": "https://www.uomax.com.ar/13009-large_default/crema-facial-bag%C3%B3vit-pro-bio-de-noche-antiage-x-50-gr.jpg",
       "especialidad": "Medicina Estética"
     },
     {
       "id": 6,
       "nombre": "Sesión de Ácido Hialurónico",
       "precio": 15000,
-      "img": "https://via.placeholder.com/200?text=Acido+Hialuronico",
+      "img": "https://mejorconsalud.as.com/wp-content/uploads/2020/08/sesion-acido-hialuronico.jpg",
       "especialidad": "Medicina Estética"
     },
     {
       "id": 7,
       "nombre": "Limpieza Facial Profunda",
-      "precio": 4000,
-      "img": "https://via.placeholder.com/200?text=Limpieza+Facial",
+      "precio": 20000,
+      "img": "https://sevilla.abc.es/estilo/bulevarsur/wp-content/uploads/sites/14/2020/04/limpieza-facial-casa-eliminar-puntos-negros.jpg",
       "especialidad": "Cosmetología"
     },
     {
       "id": 8,
       "nombre": "Peeling Químico",
-      "precio": 8000,
-      "img": "https://via.placeholder.com/200?text=Peeling",
+      "precio": 40000,
+      "img": "https://postgradomedicina.com/wp-content/uploads/peeling-quimico.jpg",
       "especialidad": "Cosmetología"
     },
     {
       "id": 9,
       "nombre": "Evaluación Hormonal Completa",
-      "precio": 7000,
-      "img": "https://via.placeholder.com/200?text=Endocrinologia",
+      "precio": 5900,
+      "img": "https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_525,h_525/https://www.lmsamalab.com.mx/wp-content/uploads/2022/12/Perfil-Hormonal-1200x1200.jpg",
       "especialidad": "Endocrinología"
     },
     {
       "id": 10,
       "nombre": "Tratamiento para Regulación Metabólica",
-      "precio": 9000,
-      "img": "https://via.placeholder.com/200?text=Metabolismo",
+      "precio": 40000,
+      "img": "https://blob.medicinaysaludpublica.com/images/2022/02/19/sindrome-metabolico-mesa-de-trabajo-1.png",
       "especialidad": "Endocrinología"
     }
   ]
